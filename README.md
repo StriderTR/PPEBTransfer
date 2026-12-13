@@ -2,6 +2,8 @@
 
 A portable Windows front end for moving files between your PC and the PicoPEB SD card over Wi-Fi, so you don't have to remove the card. It is based on the XFER file transfer tool by [JasonACT](https://forums.atariage.com/profile/82586-jasonact/) and released with his permission.
 
+<p align="center"><img src="https://stridertr.github.io/ClassicGeekSoftware/ppeb-transfer.jpg" alt="PicoPEB Windows File Transfer GUI screenshot"></p>
+
 ## Download
 
 **[Get the latest release](https://github.com/StriderTR/PPEBTransfer/releases/latest)**
